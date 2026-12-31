@@ -1,0 +1,32 @@
+OpenSCAD version 2021.01
+Python 3.12.16
+
+base/base_0.stl | PASS | 150.00 × 150.00 × 21.90 mm | 220 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 356.80 cm³ solid
+base/base_1.stl | PASS | 150.00 × 150.00 × 21.90 mm | 220 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 356.80 cm³ solid
+base/base_2.stl | PASS | 150.00 × 150.00 × 21.90 mm | 220 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 356.80 cm³ solid
+base/base_3.stl | PASS | 150.00 × 150.00 × 21.90 mm | 220 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 356.80 cm³ solid
+base/stack_lock_key.stl | PASS | 46.00 × 22.00 × 5.00 mm | 20 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 3.68 cm³ solid
+examples/pitch_100_node01_left.stl | PASS | 244.00 × 140.00 × 105.90 mm | 3600 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 528.18 cm³ solid
+fit-test/female_socket.stl | PASS | 38.00 × 38.00 × 14.00 mm | 44 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 18.23 cm³ solid
+fit-test/male_stud.stl | PASS | 38.00 × 38.00 × 15.90 mm | 36 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 15.56 cm³ solid
+fit-test/seam_left.stl | PASS | 30.00 × 35.00 × 14.00 mm | 104 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 12.54 cm³ solid
+fit-test/seam_right.stl | PASS | 30.00 × 35.00 × 14.00 mm | 104 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 12.54 cm³ solid
+fit-test/stack_lock_key.stl | PASS | 46.00 × 22.00 × 5.00 mm | 20 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 3.68 cm³ solid
+modules/pitch_100_left.stl | PASS | 244.00 × 140.00 × 105.90 mm | 2564 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 528.42 cm³ solid
+modules/pitch_100_right.stl | PASS | 244.00 × 140.00 × 105.90 mm | 2564 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 528.42 cm³ solid
+modules/pitch_114_left.stl | PASS | 244.00 × 140.00 × 119.90 mm | 2564 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 550.38 cm³ solid
+modules/pitch_114_right.stl | PASS | 244.00 × 140.00 × 119.90 mm | 2564 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 550.38 cm³ solid
+modules/pitch_118_left.stl | PASS | 244.00 × 140.00 × 123.90 mm | 2564 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 556.65 cm³ solid
+modules/pitch_118_right.stl | PASS | 244.00 × 140.00 × 123.90 mm | 2564 triangles | 1 shell | 0 invalid edges | 0 winding mismatches | 0 degenerate | 556.65 cm³ solid
+17/17 mesh files passed.
+
+PASS tier: no solid intersection at sampled pose
+PASS base: no solid intersection at sampled pose
+PASS key: no solid intersection at sampled pose
+
+Re-exported all 17 files from the final CAD source into a clean output directory.
+17/17 regenerated files passed the same mesh screening; all triangle geometry sets matched the checked-in files.
+Some files vary in facet ordering, so byte-identical export is not guaranteed.
+No GitHub Actions run or physical validation has been performed.
+
+Additional parametric check: a 125 mm pitch, "NODE 02" left-half export passed the mesh screen. This was a temporary test export, not included in the stock STL pack. Assembly preview CSG exported successfully.

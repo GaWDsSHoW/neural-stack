@@ -1,0 +1,16 @@
+Neural Stack Community Edition â€” v0.1.0
+Project creator and maintainer: GaWDsSHoW
+Copyright 2026 GaWDsSHoW
+SPDX-License-Identifier: CERN-OHL-S-2.0
+
+The hardware design, CAD, generated models, build tools, tests, and project
+documentation are made available under the CERN Open Hardware Licence
+Version 2 â€” Strongly Reciprocal. See LICENSE for the full terms.
+
+Source location: https://github.com/GaWDsSHoW/neural-stack
+Release source: https://github.com/GaWDsSHoW/neural-stack/tree/v0.1.0
+Include this durable public source location in distribution notices as
+applicable under LICENSE.
+The project is supplied without warranty; see docs/SAFETY.md. No certification,
+endorsement by CERN, or affiliation with any equipment or printer vendor is
+claimed.

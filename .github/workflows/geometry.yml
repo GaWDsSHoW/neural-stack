@@ -1,0 +1,21 @@
+name: Geometry screening
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install CAD CLI and label font
+        run: sudo apt-get update && sudo apt-get install -y openscad fonts-dejavu-core
+      - name: Check distributed STLs
+        run: python3 scripts/validate_meshes.py
+      - name: Export from editable source
+        run: python3 scripts/export_stls.py --output build/stl --jobs 2
+      - name: Check regenerated STLs
+        run: python3 scripts/validate_meshes.py --input build/stl
+      - name: Check sampled interference
+        run: python3 scripts/check_interference.py
